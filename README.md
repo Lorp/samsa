@@ -20,7 +20,7 @@ Also provided are: a command-line utility, Samsa-CLI (`samsa-cli.js`, for execut
 
 * [**Samsa**](docs/samsa-gui.md) is the main web app.
 * [**Samsa-CLI**](docs/samsa-cli.md) is a command-line utility for generating static instances from VFs. It is executed using Node.js.
-* [**Samsa-Core**](docs/samsa-core.md) is the JavaScript library that powers Samsa-GUI and Samsa-CLI.
+* [**Samsa-Core**](https://github.com/Lorp/samsa-core) is the JavaScript library that powers Samsa-GUI and Samsa-CLI.
 * [**Samsa-Polyfill**](docs/samsa-polyfill.md) is a demo that uses Samsa-Core to implement a VF polyfill in browsers.
 
 ## Try Samsa
